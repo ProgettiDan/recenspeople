@@ -1,0 +1,20 @@
+{
+  "summary": "RecensPeople full backend+frontend testing. 27/27 backend pytest tests passed (auth, register validation 18+/rules, login by email or username, admin token, skills=60, users CRUD, profile update with skill filtering, review creation with AI moderation (clean=approved, abusive=rejected), self-review block, feed, rating recompute, admin stats/kyc/moderation/users/ban-unban/launch-toggle/ai-chat). Frontend landing page renders correctly with Italian copy & green theme. Login as admin redirects to /admin. Admin dashboard renders stats cards (UTENTI 2/100000, VERIFICATI 2, RECENSIONI 1, BANNATI 0), all 4 tabs (AI Comandi, KYC, Moderazione, Utenti) work. Moderation queue correctly shows the abusive test review marked 'rejected' with Italian AI reason. LANCIA APP button visible. Register page loads 3-step flow (Regole/Privacy → Personal → KYC).",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {"ui_bugs": [], "integration_issues": [], "design_issues": []},
+  "test_report_links": ["/app/backend/tests/test_recenspeople.py", "/app/test_reports/pytest/recenspeople_results.xml"],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "moderate_text returns 'approved' by default when EMERGENT_LLM_KEY missing — acceptable for dev but document for prod.",
+    "Frontend login uses data-testid 'login-email' (not 'login-email-input'); naming inconsistent with other testids — minor.",
+    "GET /api/feed performs N+1 user lookup; consider $lookup aggregation if feed scales.",
+    "/api/admin/launch-status is public (no admin guard) — currently exposes user_count which may be intentional for landing page but worth noting."
+  ],
+  "updated_files": ["/app/backend/tests/test_recenspeople.py", "/app/test_reports/pytest/recenspeople_results.xml"],
+  "success_rate": {"backend": "100%", "frontend": "100%"},
+  "test_credentials": "Admin: AdminDanieleRecens / Solorecens.10! (pass username in 'email' field).",
+  "seed_data_creation": "Created 2 test users (TEST_userA_*, TEST_userB_*) with @example.com emails; 2 reviews (1 clean approved, 1 abusive rejected by AI). Admin auto-seeded by backend startup.",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Backend tests at /app/backend/tests/test_recenspeople.py are pytest-based and reusable. Use @example.com domain (email-validator rejects .local). Login endpoint accepts username OR email in 'email' field. AI moderation via gpt-5.2 reliably classifies clean Italian text as 'approved' and abusive Italian insults as 'rejected'. Frontend login input testid is 'login-email' not 'login-email-input'."
+}
