@@ -1,0 +1,141 @@
+{
+  "theme": "LIGHT",
+  "archetype": "Archetype 1 (Organic & Earthy) mixed with Fresh Tech",
+  "brand": {
+    "name": "RecensPeople",
+    "target_audience": "Gen Z / Millennials (18-35), but accessible to all",
+    "emotion": "Transparency, Trust, Accountability, Freshness",
+    "language": "Italian"
+  },
+  "colors": {
+    "background": {
+      "default": "#F9FAF8",
+      "card": "#FFFFFF",
+      "glass": "rgba(255, 255, 255, 0.7)"
+    },
+    "primary": {
+      "default": "#059669",
+      "hover": "#047857",
+      "light": "#D1F5DF",
+      "foreground": "#FFFFFF"
+    },
+    "secondary": {
+      "default": "#064E3B",
+      "muted": "#4B5563"
+    },
+    "accent": {
+      "warning": "#F59E0B",
+      "danger": "#EF4444",
+      "ai_glow": "#10B981"
+    },
+    "text": {
+      "primary": "#064E3B",
+      "secondary": "#374151",
+      "muted": "#6B7280"
+    },
+    "border": {
+      "default": "#E5E7EB",
+      "focus": "#10B981"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Cabinet Grotesk",
+      "body": "Manrope",
+      "mono": "JetBrains Mono"
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight font-black text-[#064E3B]",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-bold text-[#064E3B]",
+      "h3": "text-xl sm:text-2xl font-semibold text-[#064E3B]",
+      "body": "text-base leading-relaxed text-[#374151]",
+      "small": "text-sm text-[#6B7280]"
+    }
+  },
+  "spacing_and_layout": {
+    "container": "max-w-7xl mx-auto px-6 sm:px-8",
+    "section_gap": "gap-24 sm:gap-32",
+    "card_padding": "p-6 sm:p-8",
+    "border_radius": "rounded-2xl sm:rounded-3xl",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+    "mobile_first_profile": "max-w-md mx-auto w-full space-y-6 pb-24"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#059669] hover:bg-[#047857] text-white rounded-full px-8 py-3 font-semibold transition-all hover:-translate-y-1 shadow-lg shadow-[#059669]/30",
+      "secondary": "bg-white border-2 border-[#E5E7EB] hover:border-[#059669] text-[#064E3B] rounded-full px-8 py-3 font-semibold transition-all"
+    },
+    "cards": {
+      "default": "bg-white rounded-3xl p-6 sm:p-8 border border-[#E5E7EB] shadow-sm hover:shadow-md transition-shadow",
+      "glass": "backdrop-blur-xl bg-white/70 border border-white/40 shadow-sm rounded-3xl p-6"
+    },
+    "badges": {
+      "skill": "px-4 py-2 rounded-full text-sm font-medium bg-[#D1F5DF] text-[#059669] border border-[#059669]/20 flex items-center gap-2",
+      "ai_verified": "px-3 py-1 rounded-full text-xs font-bold bg-[#064E3B] text-[#10B981] flex items-center gap-1 uppercase tracking-wider"
+    },
+    "forms": {
+      "input": "w-full rounded-xl border border-[#E5E7EB] bg-white px-4 py-3 text-base text-[#064E3B] focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all outline-none"
+    }
+  },
+  "images": {
+    "hero_background": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/6c512f5d-9a0c-44ab-bbbd-37a2fe3d04c7/images/f1aeb04c976fbb1165f4ea749a24c102cafa2a183b62874762922395e749dc24.png",
+      "description": "Abstract green 3D background for landing page hero section"
+    },
+    "kyc_illustration": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/6c512f5d-9a0c-44ab-bbbd-37a2fe3d04c7/images/769ac70b6cfff31ee7800974d5e5281ec4552b35ec24cc8e686ce7280c6930ad.png",
+      "description": "3D KYC ID card verification illustration for auth flow"
+    },
+    "landing_group_friends": {
+      "url": "https://images.unsplash.com/photo-1511988617509-a57c8a288659",
+      "description": "Group of friends laughing, representing the social and trustworthy aspect of the app"
+    },
+    "landing_group_friends_2": {
+      "url": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac",
+      "description": "Friends sitting on a wall, showing human connection"
+    },
+    "profile_avatar_1": {
+      "url": "https://images.unsplash.com/photo-1699431391629-3c16ec42b847",
+      "description": "Young man smiling, used for a demo user profile avatar"
+    },
+    "profile_avatar_2": {
+      "url": "https://images.unsplash.com/photo-1531734510209-2da4a139a53a",
+      "description": "Man standing beside wall, used for a demo reviewer avatar"
+    }
+  },
+  "pages": {
+    "LandingPage": {
+      "layout": "Marketing Page layout. Crystal glass sticky header. Asymmetric bento grid for features. Massive typography. Hero image overlay max bg-white/40.",
+      "features": "Explain the concept: Reviewing humans based on skills (Charisma, Honesty, etc.). Highlight strict anti-bullying AI moderation and KYC requirement.",
+      "visuals": "Use 'hero_background' as the main hero background layer. Use 'landing_group_friends' overlapping in a bento block."
+    },
+    "AuthAndKYC": {
+      "layout": "Progressive disclosure flow. Clean, focused single-column form.",
+      "steps": "1. Regole e Privacy (Strict GDPR consent). 2. Dati Anagrafici (Personal Info). 3. Documento & Selfie (KYC).",
+      "visuals": "Use 'kyc_illustration' prominently to build trust and explain the ID process."
+    },
+    "User_Profile": {
+      "layout": "Mobile-first approach. Large avatar at top center, name, verified AI badge, short bio. NO POSTS.",
+      "content": "Tabbed content: 'Recensioni' (Reviews received), 'Skills'. A grid/list of 50+ skills (e.g., Carisma, Puntualità) with 1-5 star aggregates.",
+      "interaction": "Sticky bottom 'Lascia una recensione' (Write a review) button if viewing someone else."
+    },
+    "Write_Review_Modal": {
+      "layout": "Bottom sheet or centered modal.",
+      "elements": "Star rating slider (Shadcn customized), Textarea for comment, optional photo upload, AI moderation warning text ('L'IA controllerà questo commento per evitare diffamazione')."
+    },
+    "Feed_Discover": {
+      "layout": "Card-based vertical feed. Showing recent reviews of people in the network, or a search bar to find friends.",
+      "elements": "Search input, user cards with avatar, name, and top 3 skills."
+    },
+    "Admin_Dashboard": {
+      "layout": "Control Room Grid (Dense). Sidebar navigation.",
+      "features": "Stats (total users, flagged comments), KYC approval queue, AI Chat assistant terminal ('Comandi in linguaggio naturale'), and a massive RED 'LANCIA APP' toggle/button (constrained to <100k users)."
+    }
+  },
+  "technical_rules": {
+    "icons": "lucide-react",
+    "animations": "framer-motion for page transitions and micro-interactions (hover, modal open).",
+    "accessibility": "Ensure all text meets APCA contrast. Include aria-hidden on decorative icons.",
+    "testing": "All interactive and key informational elements MUST include a `data-testid` attribute in kebab-case format (e.g., `data-testid='login-button'`, `data-testid='write-review-modal'`)."
+  }
+}
